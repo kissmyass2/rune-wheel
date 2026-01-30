@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rune Wheel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<svg id="wheel" viewBox="-250 -250 500 500">
+
+  <!-- OUTER LIGHT WHEEL (FIXED) -->
+  <g id="outerWheel">
+    <circle r="200" class="outer-wheel"/>
+    <g id="dividers"></g>
+    <g id="symbols"></g>
+  </g>
+
+  <!-- INNER DARK WHEEL (DRAGGABLE) -->
+  <g id="innerWheel">
+    <circle r="130" class="inner-wheel"/>
+    <g id="letters"></g>
+  </g>
+
+</svg>
+
+<script src="script.js"></script>
+
+</body>
+</html>
